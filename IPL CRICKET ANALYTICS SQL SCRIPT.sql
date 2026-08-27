@@ -239,3 +239,4 @@ WHERE m.Result = 'runs'
   AND CAST(m.Result_margin AS UNSIGNED) BETWEEN 1 AND 5
   AND e.Bowling_team != m.Winner
 ORDER BY loss_margin ASC;
+
